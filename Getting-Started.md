@@ -1,9 +1,3 @@
-# 🚀 Getting Started
-
-A step-by-step guide to install and configure the environment.
-
----
-
 ## 👽 Step-by-step installation:
 
 ### ♨️ Prepare the system for UTF-8
