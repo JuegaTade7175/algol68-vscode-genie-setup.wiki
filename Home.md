@@ -40,4 +40,6 @@ This Wiki is the home for all detailed documentation, roadmaps, and community-co
 
 ---
 
-🎉 Feel free to click any link above and thank you for helping build this resource for the ALGOL 68 community 🎉  
+### 👋 Goodbye of the algol68-vscode-genie-setup Wiki!
+
+This Wiki was the home for all detailed documentation, roadmaps, and community-contributed guides for programming with ALGOL 68 Genie and Visual Studio Code on Windows 11 using the best possible environment.
