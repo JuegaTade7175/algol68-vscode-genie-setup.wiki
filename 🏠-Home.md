@@ -40,4 +40,4 @@ This Wiki is the home for all detailed documentation, roadmaps, and community-co
 
 ---
 
-🎉 Feel free to click any link above to dive deeper, and thank you for helping build this resource for the ALGOL 68 community! 🎉  
+🎉 Feel free to click any link above to dive deeper, and thank you for helping build this resource for the ALGOL 68 community 🎉  
