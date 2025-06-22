@@ -35,11 +35,13 @@ This Wiki is the home for all detailed documentation, roadmaps, and community-co
 
 ---
 
+### 👋 Goodbye of the `algol68-vscode-genie-setup` Wiki!
+
+This Wiki was the home for all detailed documentation, roadmaps, and community-contributed guides for programming with ALGOL 68 Genie and Visual Studio Code on Windows 11 using the best possible environment.
+
+---
+
 > "One more month of life, God, and I will make my country happy, just one more month."  
 > — Ramon Castilla
 
 ---
-
-### 👋 Goodbye of the `algol68-vscode-genie-setup` Wiki!
-
-This Wiki was the home for all detailed documentation, roadmaps, and community-contributed guides for programming with ALGOL 68 Genie and Visual Studio Code on Windows 11 using the best possible environment.
