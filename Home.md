@@ -1,4 +1,4 @@
-### 👋 Welcome to the `algol68-vscode-genie-setup` Wiki! 
+# 👋 Welcome to the `algol68-vscode-genie-setup` Wiki! 
 
 This Wiki is the home for all detailed documentation, roadmaps, and community-contributed guides for programming with ALGOL 68 Genie and Visual Studio Code on Windows 11 using the best possible environment.
 
