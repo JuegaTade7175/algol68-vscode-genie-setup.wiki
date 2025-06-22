@@ -1,4 +1,7 @@
 ## 👽 Step-by-step installation:
+A step-by-step guide to install and configure the environment fully optimized for Windows 11
+
+---
 
 ### ♨️ Prepare the system for UTF-8
 🌃 In search, type **Region** and open it:  
@@ -72,4 +75,5 @@
 
 ---
 
-Ready! You now have a modern and complete ALGOL 68 Genie development environment running inside VS Code. Enjoy coding! 🚀
+## 👽 Step-by-step installation:
+🚀 Now have a modern and complete ALGOL 68 Genie development environment running inside VS Code 🚀
