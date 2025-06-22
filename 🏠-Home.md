@@ -35,9 +35,9 @@ This Wiki is the home for all detailed documentation, roadmaps, and community-co
 
 ---
 
-> “Alone we can do so little; together we can do so much.”  
-> — Helen Keller
+> "One more month of life, God, and I will make my country happy, just one more month."  
+> — Ramon Castilla
 
 ---
 
-Feel free to click any link above to dive deeper, and thank you for helping build this resource for the ALGOL 68 community! 🎉  
+🎉 Feel free to click any link above to dive deeper, and thank you for helping build this resource for the ALGOL 68 community! 🎉  
