@@ -1,5 +1,6 @@
-## 👽 Step-by-step installation:
-A step-by-step guide to install and configure the environment fully optimized for Windows 11
+## 👽 Installation:
+
+🚀 A step-by-step guide to install and configure the environment fully optimized for Windows 11 🚀
 
 ---
 
@@ -75,5 +76,6 @@ A step-by-step guide to install and configure the environment fully optimized fo
 
 ---
 
-## 👽 Step-by-step installation:
+## 👽 Conclusion:
+
 🚀 Now have a modern and complete ALGOL 68 Genie development environment running inside VS Code 🚀
