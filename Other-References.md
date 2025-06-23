@@ -22,7 +22,7 @@ tput reset 2>/dev/null || echo -n
 * **`alias a68g='…/a68g-utf8.bat'`**        
   • Defines a simple command `a68g` to run ALGOL 68 via your `.bat` launcher.       
 
-* **`tput reset 2>/dev/null || echo -n`**
+* **`tput reset 2>/dev/null || echo -n`**         
   • Clears or resets the terminal display on startup and avoids weird glitches.
 
 ---
@@ -41,7 +41,7 @@ FontHeight=14
   • Forces Mintty to use UTF-8 `65001` charset.
 
 * **`Locale=en_US`**          
-  • Sets locale for correct US formatting.        
+  • Sets terminal locale to US formatting.    
 
 * **`FontHeight=14`**          
   • Sets font size for better readability.
