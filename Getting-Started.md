@@ -1,9 +1,3 @@
-### 👽 Installation:
-
-🚀 A step-by-step guide to install and configure the environment fully optimized for Windows 11 🚀
-
----
-
 ### ♨️ Prepare the system for UTF-8
 🌃 In search, type **Region** and open it:  
 → Go to **Administrative**, then to **non-Unicode** and check the **Beta** box.
@@ -73,9 +67,3 @@
 ### ♨️ Configure settings.json (in VS Code)
 🌃 Open Visual Studio Code, press `Ctrl+Shift+P`:  
 → Search for **settings.json** and paste the script template
-
----
-
-### 👽 Conclusion:
-
-🚀 Now have a modern and complete ALGOL 68 Genie development environment running inside VS Code 🚀
