@@ -137,7 +137,7 @@
 
 ---
 
-### 🗂️ Explorer & Accessibility
+### 🗃️ Explorer & Accessibility
 
 * **`explorer.confirmDelete`: `false`**           
   • Disables the “Are you sure?” popup when deleting files in the Explorer.
