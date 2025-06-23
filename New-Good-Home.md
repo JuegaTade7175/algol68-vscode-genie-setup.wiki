@@ -25,8 +25,8 @@ This Wiki is the home for all detailed documentation, roadmaps, and community-co
 
 ### 🚀 How You Can Help
 
-- **Edit existing pages** to improve clarity or update instructions.  
-- **Add new guides** for advanced use cases (custom scripts).  
+- **Edit existing pages** to improve clarity or updates.  
+- **Add new guides** for advanced use cases (scripts).  
 - **Report issues** or suggest features on Discussions.
 - **Submit pull requests** to enhance examples or docs.
 
