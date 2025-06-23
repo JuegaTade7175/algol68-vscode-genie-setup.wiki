@@ -10,18 +10,18 @@ tput reset 2>/dev/null || echo -n
 
 ### What it does:
 
-* `export LANG` and `export LC_ALL`:       
+* **`export LANG` and `export LC_ALL`**       
   • Forces the Git Bash terminal to use UTF-8 encoding for language and locale.       
   • Ensures correct display of special characters and ligatures.     
 
-* `export WINPTY_UTF8=1`:      
+* **`export WINPTY_UTF8=1`**      
   • Tells Windows terminal emulator (winpty) to use UTF-8 mode — needed for ALGOL 68 output.         
 
-* `alias a68g='…/a68g-utf8.bat'`:        
+* **`alias a68g='…/a68g-utf8.bat'`**        
   • Defines a simple command `a68g` to run ALGOL 68 without needing to type the full path.         
   • Runs via your `.bat` launcher which forces UTF-8.       
 
-* `tput reset 2>/dev/null || echo -n`:
+* **`tput reset 2>/dev/null || echo -n`**
   • Clears or resets the terminal display on startup.
   • Avoids weird glitches when switching sessions.
 
@@ -37,13 +37,13 @@ FontHeight=14
 
 ### What it does:
 
-* `Charset=UTF-8`:           
+* **`Charset=UTF-8`**           
   • Forces Mintty to use UTF-8 charset.
 
-* `Locale=en_US`:          
+* **`Locale=en_US`**          
   • Sets locale for correct US formatting.        
 
-* `FontHeight=14`:          
+* **`FontHeight=14`**          
   • Sets font size for better readability.
 
 ---
@@ -58,12 +58,11 @@ chcp 65001 > nul
 
 ### What it does:
 
-* **`@echo off`:**      
+* **`@echo off`**      
   • Prevents the batch file from displaying its own commands when running.
 
-* **`chcp 65001 > nul`:**           
+* **`chcp 65001 > nul`**           
   • Sets console code page to UTF-8 (`65001`) and `> nul` hides command output.                
 
-* Runs:
-  **`"…\a68g.exe" %*`**        
+* **`"…\a68g.exe" %*`**        
   • Executes ALGOL 68 compiler with any parameters you pass (`%*`).            
