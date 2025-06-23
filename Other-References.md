@@ -10,7 +10,7 @@ tput reset 2>/dev/null || echo -n
 
 ### What it does:
 
-* **`export LANG` and `export LC_ALL`**       
+* **`export LANG`** and **`export LC_ALL`**       
   • Forces the Git Bash terminal to use UTF-8 encoding for language and locale.       
   • Ensures correct display of special characters and ligatures.     
 
