@@ -6,7 +6,7 @@
 
 ---
 
-### 🖥️ Terminal Profiles
+### 🖨️ Terminal Profiles
 
 * **`terminal.integrated.profiles.windows`: `{}`**    
   • Defines named terminal profiles you can pick in Windows.
@@ -85,7 +85,7 @@
 
 ---
 
-### 💽 File Associations
+### 📀 File Associations
 
 * **`files.associations`**
 
