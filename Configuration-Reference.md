@@ -8,9 +8,8 @@
 
 ### 🖥️ Terminal Profiles
 
-`terminal.integrated.profiles.windows`       
-
-Defines named terminal profiles you can pick in Windows.
+* **`terminal.integrated.profiles.windows`**       
+  • Defines named terminal profiles you can pick in Windows.
 
 * **PowerShell**
 
