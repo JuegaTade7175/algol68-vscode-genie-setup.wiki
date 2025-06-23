@@ -8,8 +8,6 @@ alias a68g='/LETTER/Users/your_username/LOCATION/algol68g-3.5.14.win32/algol68g-
 tput reset 2>/dev/null || echo -n
 ````
 
-### What it does:
-
 * **`export LANG=en_US.UTF-8`**                  
   • Sets system language to UTF-8 `65001` encoding for language and locale.    
 
@@ -35,8 +33,6 @@ Locale=en_US
 FontHeight=14
 ```
 
-### What it does:
-
 * **`Charset=UTF-8`**           
   • Forces Mintty to use UTF-8 `65001` charset.
 
@@ -55,8 +51,6 @@ FontHeight=14
 chcp 65001 > nul
 "LETTER:\Users\your_username\LOCATION\algol68g-3.5.14.win32\algol68g-3.5.14\bin\a68g.exe" %*
 ```
-
-### What it does:
 
 * **`@echo off`**      
   • Prevents the batch file from displaying its own commands when running.
