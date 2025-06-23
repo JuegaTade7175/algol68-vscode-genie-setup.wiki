@@ -29,7 +29,7 @@ This Wiki is the home for all detailed documentation, roadmaps, and community-co
 ### 🚀 How You Can Help
 
 - **Edit existing pages** to improve clarity or update instructions.  
-- **Add new guides** for advanced use cases (e.g., custom gnuplot scripts).  
+- **Add new guides** for advanced use cases (custom gnuplot scripts).  
 - **Report issues** or suggest features in [Discussions](https://github.com/JuegaTade7175/algol68-vscode-genie-setup/discussions).  
 - **Submit pull requests** to enhance examples or docs.
 
