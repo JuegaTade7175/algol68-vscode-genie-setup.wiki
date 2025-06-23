@@ -1,4 +1,4 @@
-### 📄 `.bashrc`
+### 🍪 `.bashrc`
 
 ```bash
 export LANG=en_US.UTF-8
@@ -27,7 +27,7 @@ tput reset 2>/dev/null || echo -n
 
 ---
 
-### 📄 `.minttyrc`
+### 🌿 `.minttyrc`
 
 ```ini
 Charset=UTF-8
@@ -48,7 +48,7 @@ FontHeight=14
 
 ---
 
-### 📄 `a68g-utf8.bat`
+### 🦇 `a68g-utf8.bat`
 
 ```bat
 @echo off
