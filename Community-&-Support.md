@@ -9,7 +9,7 @@
 
 ### 👮‍♂️ Community Rules
 
-🆘 Be polite and respectful.   
+🆘 Be polite and a good user.   
 🆘 No spamming or bad messajes.   
-🆘 English or Spanish both welcome.    
+🆘 English or Spanish welcome.    
 🆘 This is an open learning space.    
