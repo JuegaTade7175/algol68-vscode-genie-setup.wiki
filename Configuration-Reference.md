@@ -1,6 +1,6 @@
 ### 🔖 Schema Settings
 
-* **`json.schemas`: `[]`**
+* **`json.schemas`: `[]`**                     
   • Disables automatic JSON schema validations.          
   • Keeps VS Code from suggesting unrelated schema rules.
 
