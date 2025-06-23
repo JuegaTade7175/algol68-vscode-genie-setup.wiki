@@ -85,7 +85,7 @@
 
 ---
 
-### 📂 File Associations
+### 💽 File Associations
 
 * **`files.associations`**
 
