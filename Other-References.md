@@ -65,4 +65,4 @@ chcp 65001 > nul
   • Sets console code page to UTF-8 `65001` and `> nul` hides command output.                
 
 * **`"…\a68g.exe" %*`**        
-  • Executes ALGOL 68 compiler with any parameters you pass (`%*`).            
+  • Executes ALGOL 68 compiler with any parameters you could pass (`%*`).            
