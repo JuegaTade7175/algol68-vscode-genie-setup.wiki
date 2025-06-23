@@ -27,7 +27,7 @@ This Wiki is the home for all detailed documentation, roadmaps, and community-co
 
 - **Edit existing pages** to improve clarity or update instructions.  
 - **Add new guides** for advanced use cases (custom scripts).  
-- **Report issues** or suggest features in [Discussions](https://github.com/JuegaTade7175/algol68-vscode-genie-setup/discussions).  
+- **Report issues** or suggest features on Discussions.
 - **Submit pull requests** to enhance examples or docs.
 
 ---
