@@ -70,7 +70,16 @@ chcp 65001 > nul
   • Executes ALGOL 68 compiler with any parameters you pass (`%*`).
   • Acts like a "UTF-8-safe launcher" for ALGOL 68 Genie.
 
----
 
-✅ **Summary:**
-These files work together to ensure that **Git Bash + Visual Studio Code** can run ALGOL 68 Genie with proper UTF-8 support — showing correct text, accents, ligatures, emojis — and giving you a smooth terminal experience.
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Line | Purpose
+-- | --
+@echo off | Prevents batch commands from being shown in the console output.
+chcp 65001 > nul | Sets code page to UTF-8 (65001) for Windows CMD.
+"a68g.exe" %* | Runs ALGOL 68 Genie with any arguments passed. Example: a68g myfile.a68.
+
+</body></html><!--EndFragment-->
+</body>
+</html>
