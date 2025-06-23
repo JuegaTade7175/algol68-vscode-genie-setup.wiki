@@ -1,6 +1,6 @@
 ### 📚 Wiki Navigation
 
-- [🏠 Home](Home)
+- [🏠 Principal Home](Principal-Home)
 - [🚀 Getting Started](Getting-Started)
 - [⚙️ Principal References](Principal-References)
 - [🎨 Other References](Other-References)
