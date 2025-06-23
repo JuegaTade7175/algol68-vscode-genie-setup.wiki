@@ -9,7 +9,7 @@ This Wiki is the home for all detailed documentation, roadmaps, and community-co
 1. [Getting Started](Getting-Started)  
    A step-by-step guide to install and configure the environment.
 
-2. [Configuration Reference](Configuration-Reference)  
+2. [Principal References](Principal-References)  
    In-depth explanation of `settings.json` and the role of each function.
 
 3. [Other References](Other-References)  
