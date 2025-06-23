@@ -110,7 +110,7 @@
   • Hides the “empty editor” hint when no file is open.
 
 * **`editor.formatOnSave`: `true`**          
-  • Automatically formats code on save (doesn’t affect compiler files).
+  • Automatically formats code on save (doesn’t affectcompilerfiles).
 
 * **`editor.quickSuggestions.strings`: `true`**      
   • Enables suggestions while typing inside string literals.
