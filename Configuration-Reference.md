@@ -24,7 +24,7 @@
   ```
 
   • Uses built-in PowerShell, keeps it open after commands.           
-  • Forces UTF-8 output (`chcp 65001`) for correct character display.
+  • Forces UTF-8 output (`65001`) for correct character display.
 
 * **Command Prompt**
 
