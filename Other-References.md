@@ -17,15 +17,13 @@ tput reset 2>/dev/null || echo -n
   • Forces the Git Bash terminal to ensure correct display of special characters.
 
 * **`export WINPTY_UTF8=1`**                
-  • Tells Windows terminal emulator (winpty) to use UTF-8 mode — needed for ALGOL 68 output.         
+  • Tells Windows 11 terminal emulator (`winpty`) to use UTF-8 (`65001`) mode.         
 
 * **`alias a68g='…/a68g-utf8.bat'`**        
-  • Defines a simple command `a68g` to run ALGOL 68 without needing to type the full path.         
-  • Runs via your `.bat` launcher which forces UTF-8.       
+  • Defines a simple command `a68g` to run ALGOL 68 via your `.bat` launcher.       
 
 * **`tput reset 2>/dev/null || echo -n`**
-  • Clears or resets the terminal display on startup.
-  • Avoids weird glitches when switching sessions.
+  • Clears or resets the terminal display on startup and avoids weird glitches.
 
 ---
 
