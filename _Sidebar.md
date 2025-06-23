@@ -2,7 +2,7 @@
 
 - [🏠 Home](Home)
 - [🚀 Getting Started](Getting-Started)
-- [⚙️ Configuration Reference](Configuration-Reference)
+- [⚙️ Principal References](Principal-References)
 - [🎨 Other References](Other-References)
 - [🛠️ Troubleshooting](Troubleshooting)
 - [🗺️ Roadmap](Roadmap)
