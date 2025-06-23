@@ -23,7 +23,7 @@
   ]
   ```
 
-  • Uses built-in PowerShell, keeps it open after commands.         
+  • Uses built-in PowerShell, keeps it open after commands.           
   • Forces UTF-8 output (`chcp 65001`) for correct character display.
 
 * **Command Prompt**
@@ -37,7 +37,7 @@
   "icon": "terminal-cmd"
   ```
 
-  • Falls back between 64-bit and 32-bit `cmd.exe`.
+  • Falls back between 64-bit and 32-bit `cmd.exe`.              
   • `/K chcp 65001` sets UTF-8 and keeps the window open.
 
 * **Git Bash**
@@ -48,7 +48,7 @@
   "icon": "terminal-bash"
   ```
 
-  • Launches Git Bash as a login shell, so your `.bashrc` runs.
+  • Launches Git Bash as a login shell, so your `.bashrc` runs.          
   • Use this for your `alias a68g` and other bash-style configs.
 
 ---
