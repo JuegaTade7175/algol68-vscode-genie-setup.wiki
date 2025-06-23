@@ -6,7 +6,7 @@ This Wiki is the home for all detailed documentation, roadmaps, and community-co
 
 ### 📚 Contents
 
-1. [Current New Home](Current-New-Home)            
+1. [New Home](New-Home)            
    The current page on where we are now, the beginning of the wiki.
 
 2. [Getting Started](Getting-Started)  
