@@ -6,16 +6,19 @@ This Wiki is the home for all detailed documentation, roadmaps, and community-co
 
 ### 📚 Contents
 
-1. [Getting Started](Getting-Started)  
+1. [Home](Home)
+   The current page on where we are now.
+
+2. [Getting Started](Getting-Started)  
    A step-by-step guide to install and configure the environment.
 
-2. [Principal References](Principal-References)  
+3. [Principal References](Principal-References)  
    In-depth explanation of `settings.json` and the role of each function.
 
-3. [Other References](Other-References)  
-   Showcase of sample `.a68` programs: from “Hello, world!” to gnuplot integration.
+4. [Other References](Other-References)  
+   In-depth explanation of `.bashrc`, `.minttyrc`, `.bat`, and their role.
 
-4. [Community & Support](Community-&-Support)  
+5. [Community & Support](Community-&-Support)  
    Links to Discussions, Issue templates, Sponsorship info, and how to contribute.
 
 ---
