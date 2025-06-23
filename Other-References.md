@@ -37,13 +37,13 @@ FontHeight=14
 
 ### What it does:
 
-* `Charset=UTF-8`:
-  • Forces Mintty (the terminal used by Git Bash) to use UTF-8.
+* `Charset=UTF-8`:           
+  • Forces Mintty to use UTF-8 charset.
 
-* `Locale=en_US`:
-  • Sets terminal locale to US English.
+* `Locale=en_US`:          
+  • Sets locale for correct US formatting.        
 
-* `FontHeight=14`:
+* `FontHeight=14`:          
   • Sets font size for better readability.
 
 ---
@@ -62,8 +62,7 @@ chcp 65001 > nul
   • Prevents the batch file from displaying its own commands when running.
 
 * `chcp 65001 > nul`:           
-  • Sets console code page to UTF-8 (`65001`) — required for ALGOL 68 output.         
-  • `> nul` hides command output.          
+  • Sets console code page to UTF-8 (`65001`) and `> nul` hides command output.                
 
 * Runs:
   `"…\a68g.exe" %*`        
