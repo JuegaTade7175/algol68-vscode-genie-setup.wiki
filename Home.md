@@ -10,9 +10,9 @@ This Wiki is the home for all detailed documentation, roadmaps, and community-co
    A step-by-step guide to install and configure the environment.
 
 2. [Configuration Reference](Configuration-Reference)  
-   In-depth explanation of `settings.json`, `.bashrc`, `.minttyrc`, `.bat`, and the helper scripts.
+   In-depth explanation of `settings.json` and the role of each function.
 
-3. [Examples Gallery](Examples-Gallery)  
+3. [Other References](Other-References)  
    Showcase of sample `.a68` programs: from “Hello, world!” to gnuplot integration.
 
 4. [Roadmap](Roadmap)  
