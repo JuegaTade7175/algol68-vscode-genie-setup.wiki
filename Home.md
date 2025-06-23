@@ -15,13 +15,7 @@ This Wiki is the home for all detailed documentation, roadmaps, and community-co
 3. [Other References](Other-References)  
    Showcase of sample `.a68` programs: from “Hello, world!” to gnuplot integration.
 
-4. [Roadmap](Roadmap)  
-   Planned features, improvements, and milestones for future releases (v1.1, v2.0, etc.).
-
-5. [Troubleshooting](Troubleshooting)  
-   Common errors, FAQs, and solutions contributed by the community.
-
-6. [Community & Support](Community-&-Support)  
+4. [Community & Support](Community-&-Support)  
    Links to Discussions, Issue templates, Sponsorship info, and how to contribute.
 
 ---
