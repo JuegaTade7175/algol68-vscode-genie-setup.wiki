@@ -1,7 +1,7 @@
-### 💬 What You Can Do
+### 📢 What You Can Do
 
 ✅ Ask questions on Discussions.      
-✅ Open an Issue if you find a bug.         
+✅ Opppen an Issue if you find a bug.         
 ✅ Chat with others on the forum.        
 ✅ Contribute by sharing your tips.     
 
