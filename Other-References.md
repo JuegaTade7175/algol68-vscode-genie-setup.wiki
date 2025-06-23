@@ -11,13 +11,13 @@ tput reset 2>/dev/null || echo -n
 ### What it does:
 
 * **`export LANG=en_US.UTF-8`**                  
-  • Sets system language to UTF-8 (`65001`) encoding for language and locale.    
+  • Sets system language to UTF-8 `65001` encoding for language and locale.    
 
 * **`export LC_ALL=en_US.UTF-8`**         
   • Forces the Git Bash terminal to ensure correct display of special characters.
 
 * **`export WINPTY_UTF8=1`**                
-  • Tells Windows 11 terminal emulator (`winpty`) to use UTF-8 (`65001`) mode.         
+  • Tells Windows 11 terminal emulator `winpty` to use UTF-8 `65001` mode.         
 
 * **`alias a68g='…/a68g-utf8.bat'`**        
   • Defines a simple command `a68g` to run ALGOL 68 via your `.bat` launcher.       
@@ -38,7 +38,7 @@ FontHeight=14
 ### What it does:
 
 * **`Charset=UTF-8`**           
-  • Forces Mintty to use UTF-8 (`65001`) charset.
+  • Forces Mintty to use UTF-8 `65001` charset.
 
 * **`Locale=en_US`**          
   • Sets locale for correct US formatting.        
@@ -62,7 +62,7 @@ chcp 65001 > nul
   • Prevents the batch file from displaying its own commands when running.
 
 * **`chcp 65001 > nul`**           
-  • Sets console code page to UTF-8 (`65001`) and `> nul` hides command output.                
+  • Sets console code page to UTF-8 `65001` and `> nul` hides command output.                
 
 * **`"…\a68g.exe" %*`**        
   • Executes ALGOL 68 compiler with any parameters you pass (`%*`).            
