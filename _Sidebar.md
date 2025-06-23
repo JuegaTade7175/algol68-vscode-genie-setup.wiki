@@ -3,7 +3,7 @@
 - [🏠 Home](Home)
 - [🚀 Getting Started](Getting-Started)
 - [⚙️ Configuration Reference](Configuration-Reference)
-- [🎨 Examples Gallery](Examples-Gallery)
+- [🎨 Other References](Other-References)
 - [🛠️ Troubleshooting](Troubleshooting)
 - [🗺️ Roadmap](Roadmap)
 - [💬 Community & Support](Community-&-Support)
