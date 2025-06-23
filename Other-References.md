@@ -1,29 +1,76 @@
-### 1️⃣ `.bashrc`
+### 📄 `.bashrc`
 
 ```bash
 export LANG=en_US.UTF-8
 export LC_ALL=en_US.UTF-8
 export WINPTY_UTF8=1
 alias a68g='/LETTER/Users/your_username/LOCATION/algol68g-3.5.14.win32/algol68g-3.5.14/bin/a68g-utf8.bat'
-tput reset 2&gt;/dev/null || echo -n
-</code></pre>
-<h3>What each line does:</h3>
+tput reset 2>/dev/null || echo -n
+````
 
-Line | Purpose
--- | --
-export LANG=en_US.UTF-8 | Sets system language to UTF-8 (for proper character display in Git Bash).
-export LC_ALL=en_US.UTF-8 | Forces locale (sorting, dates, etc.) to UTF-8.
-export WINPTY_UTF8=1 | Enables UTF-8 encoding for winpty (used by Git Bash).
-alias a68g='...' | Creates an alias so you can just type a68g myfile.a68 to run ALGOL 68 Genie.
-tput reset ... | Clears the terminal at startup. If tput is not available, it prints nothing.
+### What it does:
 
+* `export LANG` and `export LC_ALL`:
+  • Forces the Git Bash terminal to use UTF-8 encoding for language and locale.
+  • Ensures correct display of special characters and ligatures.
 
-<hr>
-<p>✅ <strong>Summary</strong><br>
-Together, these files ensure that <strong>Git Bash</strong> and <strong>Command Prompt</strong> run ALGOL 68 Genie correctly with full UTF-8 support, matching the settings in your <code inline="">settings.json</code>.</p>
-<hr>
-<pre><code>
-Si quieres, también te puedo hacer **la versión en inglés** o **en español** — tú me dices cuál prefieres para tu Wiki 🚀.
-</code></pre></body></html><!--EndFragment-->
-</body>
-</html>
+* `export WINPTY_UTF8=1`:
+  • Tells Windows terminal emulator (winpty) to use UTF-8 mode — needed for ALGOL 68 output.
+
+* `alias a68g='…/a68g-utf8.bat'`:
+  • Defines a simple command `a68g` to run ALGOL 68 without needing to type the full path.
+  • Runs via your `.bat` launcher which forces UTF-8.
+
+* `tput reset 2>/dev/null || echo -n`:
+  • Clears or resets the terminal display on startup.
+  • Avoids weird glitches when switching sessions.
+
+---
+
+### 📄 `.minttyrc`
+
+```ini
+Charset=UTF-8
+Locale=en_US
+FontHeight=14
+```
+
+### What it does:
+
+* `Charset=UTF-8`:
+  • Forces Mintty (the terminal used by Git Bash) to use UTF-8.
+
+* `Locale=en_US`:
+  • Sets terminal locale to US English.
+
+* `FontHeight=14`:
+  • Sets font size for better readability.
+
+---
+
+### 📄 `a68g-utf8.bat`
+
+```bat
+@echo off
+chcp 65001 > nul
+"LETTER:\Users\your_username\LOCATION\algol68g-3.5.14.win32\algol68g-3.5.14\bin\a68g.exe" %*
+```
+
+### What it does:
+
+* `@echo off`:
+  • Prevents the batch file from displaying its own commands when running.
+
+* `chcp 65001 > nul`:
+  • Sets console code page to UTF-8 (`65001`) — required for ALGOL 68 output.
+  • `> nul` hides command output.
+
+* Runs:
+  `"…\a68g.exe" %*`
+  • Executes ALGOL 68 compiler with any parameters you pass (`%*`).
+  • Acts like a "UTF-8-safe launcher" for ALGOL 68 Genie.
+
+---
+
+✅ **Summary:**
+These files work together to ensure that **Git Bash + Visual Studio Code** can run ALGOL 68 Genie with proper UTF-8 support — showing correct text, accents, ligatures, emojis — and giving you a smooth terminal experience.
