@@ -10,11 +10,13 @@ tput reset 2>/dev/null || echo -n
 
 ### What it does:
 
-* **`export LANG`** and **`export LC_ALL`**       
-  • Forces the Git Bash terminal to use UTF-8 encoding for language and locale.       
-  • Ensures correct display of special characters and ligatures.     
+* **`export LANG=en_US.UTF-8`**                  
+  • Sets system language to UTF-8 (`65001`) encoding for language and locale.    
 
-* **`export WINPTY_UTF8=1`**      
+* **`export LC_ALL=en_US.UTF-8`**         
+  • Forces the Git Bash terminal to ensure correct display of special characters.
+
+* **`export WINPTY_UTF8=1`**                
   • Tells Windows terminal emulator (winpty) to use UTF-8 mode — needed for ALGOL 68 output.         
 
 * **`alias a68g='…/a68g-utf8.bat'`**        
@@ -38,7 +40,7 @@ FontHeight=14
 ### What it does:
 
 * **`Charset=UTF-8`**           
-  • Forces Mintty to use UTF-8 charset.
+  • Forces Mintty to use UTF-8 (`65001`) charset.
 
 * **`Locale=en_US`**          
   • Sets locale for correct US formatting.        
