@@ -131,7 +131,7 @@
 }
 ```
 
-• Forces UTF-8 in `.a68` files.            
+• Forces UTF-8 in `.a68` and `.alg` files.            
 • Uses 4 spaces per tab.              
 • Disables auto-indent sniffing for consistent formatting.
 
