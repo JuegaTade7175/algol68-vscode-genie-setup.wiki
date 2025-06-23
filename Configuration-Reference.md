@@ -120,7 +120,7 @@
 
 ---
 
-### 📐 \[algol68]-Specific Settings
+### 🦺 \[algol68]-Specific Settings
 
 ```json
 "[algol68]": {
@@ -137,7 +137,7 @@
 
 ---
 
-### 🗃️ Explorer & Accessibility
+### 🔍 Explorer & Accessibility
 
 * **`explorer.confirmDelete`: `false`**           
   • Disables the “Are you sure?” popup when deleting files in the Explorer.
