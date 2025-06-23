@@ -20,7 +20,7 @@ tput reset 2>/dev/null || echo -n
   • Tells Windows 11 terminal emulator `winpty` to use UTF-8 `65001` mode.         
 
 * **`alias a68g='…/a68g-utf8.bat'`**        
-  • Defines a simple command `a68g` to run ALGOL 68 via your `.bat` launcher.       
+  • Defines a simple command `a68g` to run ALGOL 68 via the `.bat` launcher.       
 
 * **`tput reset 2>/dev/null || echo -n`**         
   • Clears or resets the terminal display on startup and avoids weird glitches.
