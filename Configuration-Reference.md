@@ -24,7 +24,7 @@
   ```
 
   • Uses built-in PowerShell, keeps it open after commands.           
-  • Forces UTF-8 output (`65001`) for correct character display.
+  • Forces UTF-8 (`65001`) for correct character display.
 
 * **Command Prompt**
 
@@ -38,7 +38,7 @@
   ```
 
   • Falls back between 64-bit and 32-bit `cmd.exe`.              
-  • `/K chcp 65001` sets UTF-8 and keeps the window open.
+  • `/K chcp 65001` sets UTF-8 (`65001`) and keeps the window open.
 
 * **Git Bash**
 
@@ -101,10 +101,10 @@
 ### 📄 Editor & Workspace Settings
 
 * **`files.autoGuessEncoding`: `false`**      
-  • Disables auto-detection of file encoding (we enforce UTF-8).
+  • Disables auto-detection of file encoding (UTF-8 (`65001`)).
 
 * **`files.encoding`: `"utf8"`**           
-  • Sets default file encoding to UTF-8 for all files.
+  • Sets default file encoding to UTF-8 (`65001`) for all files.
 
 * **`workbench.editor.empty.hint`: `"hidden"`**           
   • Hides the “empty editor” hint when no file is open.
@@ -131,7 +131,7 @@
 }
 ```
 
-• Forces UTF-8 in `.a68` and `.alg` files.            
+• Forces UTF-8 (`65001`) in `.a68` and `.alg` files.            
 • Uses 4 spaces per tab.              
 • Disables auto-indent sniffing for consistent formatting.
 
