@@ -1,6 +1,6 @@
 ### 🔖 Schema Settings
 
-* `json.schemas`: `[]`                     
+* **`json.schemas`: `[]`**                     
   • Disables automatic JSON schema validations.          
   • Keeps VS Code from suggesting unrelated schema rules.
 
@@ -8,7 +8,7 @@
 
 ### 🖥️ Terminal Profiles
 
-* `terminal.integrated.profiles.windows`: `{}`    
+* **`terminal.integrated.profiles.windows`: `{}`**    
   • Defines named terminal profiles you can pick in Windows.
 
 * **PowerShell**
