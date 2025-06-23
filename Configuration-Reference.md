@@ -1,55 +1,4 @@
-````markdown
-# ⚙️ `settings.json` Reference
-
-Below is a full breakdown of each setting in your recommended `settings.json` for **algol68-vscode-genie-setup**. You can paste this into your GitHub Wiki page (e.g. under “Configuration Reference”).
-
----
-
-```json
-{
-  "json.schemas": [],
-  "terminal.integrated.profiles.windows": {
-    "PowerShell": { … },
-    "Command Prompt": { … },
-    "Git Bash": { … }
-  },
-  "terminal.integrated.enablePersistentSessions": false,
-  "terminal.integrated.fontFamily": "Cascadia Code PL",
-  "terminal.integrated.unicodeVersion": "11",
-  "code-runner.executorMap": {
-    "algol68": "cd $dir && a68g $fileName"
-  },
-  "code-runner.runInTerminal": true,
-  "code-runner.saveFileBeforeRun": true,
-  "code-runner.clearPreviousOutput": true,
-  "files.associations": {
-    "*.a68": "algol68",
-    "*.alg": "algol68"
-  },
-  "terminal.integrated.defaultProfile.windows": "PowerShell",
-  "files.autoGuessEncoding": false,
-  "files.encoding": "utf8",
-  "workbench.editor.empty.hint": "hidden",
-  "editor.formatOnSave": true,
-  "editor.quickSuggestions": {
-    "strings": true
-  },
-  "editor.fontLigatures": true,
-  "[algol68]": {
-    "files.encoding": "utf8",
-    "editor.tabSize": 4,
-    "editor.insertSpaces": true,
-    "editor.detectIndentation": false
-  },
-  "explorer.confirmDelete": false,
-  "editor.accessibilitySupport": "on",
-  "security.workspace.trust.untrustedFiles": "open"
-}
-````
-
----
-
-## 🔖 Schema Settings
+### 🔖 Schema Settings
 
 * **`json.schemas`: `[]`**
   • Disables automatic JSON schema validations.
@@ -57,7 +6,7 @@ Below is a full breakdown of each setting in your recommended `settings.json` fo
 
 ---
 
-## 🖥️ Terminal Profiles
+### 🖥️ Terminal Profiles
 
 ### `terminal.integrated.profiles.windows`
 
@@ -105,7 +54,7 @@ Defines named terminal profiles you can pick in Windows.
 
 ---
 
-## 🔧 General Terminal Settings
+### 🔧 General Terminal Settings
 
 * **`terminal.integrated.enablePersistentSessions`: `false`**
   • Prevents VS Code from restoring old terminal sessions on restart.
@@ -121,7 +70,7 @@ Defines named terminal profiles you can pick in Windows.
 
 ---
 
-## 🏃 Code Runner Integration
+### 🏃 Code Runner Integration
 
 * **`code-runner.executorMap.algol68`: `"cd $dir && a68g $fileName"`**
   • Tells Code Runner to `cd` into your file’s directory, then run `a68g <file>`.
@@ -137,7 +86,7 @@ Defines named terminal profiles you can pick in Windows.
 
 ---
 
-## 📂 File Associations
+### 📂 File Associations
 
 * **`files.associations`**
 
@@ -150,7 +99,7 @@ Defines named terminal profiles you can pick in Windows.
 
 ---
 
-## 📄 Editor & Workspace Settings
+### 📄 Editor & Workspace Settings
 
 * **`files.autoGuessEncoding`: `false`**
   • Disables auto-detection of file encoding (we enforce UTF-8).
@@ -172,7 +121,7 @@ Defines named terminal profiles you can pick in Windows.
 
 ---
 
-## 📐 \[algol68]-Specific Settings
+### 📐 \[algol68]-Specific Settings
 
 ```json
 "[algol68]": {
@@ -189,7 +138,7 @@ Defines named terminal profiles you can pick in Windows.
 
 ---
 
-## 🗂️ Explorer & Accessibility
+### 🗂️ Explorer & Accessibility
 
 * **`explorer.confirmDelete`: `false`**
   • Disables the “Are you sure?” popup when deleting files in the Explorer.
