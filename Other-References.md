@@ -58,13 +58,12 @@ chcp 65001 > nul
 
 ### What it does:
 
-* `@echo off`:      
+* **`@echo off`:**      
   • Prevents the batch file from displaying its own commands when running.
 
-* `chcp 65001 > nul`:           
+* **`chcp 65001 > nul`:**           
   • Sets console code page to UTF-8 (`65001`) and `> nul` hides command output.                
 
 * Runs:
-  `"…\a68g.exe" %*`        
-  • Executes ALGOL 68 compiler with any parameters you pass (`%*`).          
-  • Acts like a "UTF-8-safe launcher" for ALGOL 68 Genie.      
+  **`"…\a68g.exe" %*`**        
+  • Executes ALGOL 68 compiler with any parameters you pass (`%*`).            
