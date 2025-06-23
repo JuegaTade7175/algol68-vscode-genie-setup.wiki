@@ -6,8 +6,8 @@ This Wiki is the home for all detailed documentation, roadmaps, and community-co
 
 ### 📚 Contents
 
-1. [Home](Home)
-   The current page on where we are now.
+1. [Home](Home)             
+   The current page on where we are now, the beginning of the wiki.
 
 2. [Getting Started](Getting-Started)  
    A step-by-step guide to install and configure the environment.
