@@ -147,3 +147,12 @@
 
 * **`security.workspace.trust.untrustedFiles`: `"open"`**          
   • Allows opening files from untrusted workspaces without extra prompts.
+
+* **`allowCodeShifting`: `"never"`**      
+→ Evita que la sugerencia inline te mueva el código que ya tienes escrito (safe).
+
+* **`renderSideBySide`: `"never"`**    
+→ No muestra la sugerencia "al costado", solo inline.
+
+* **`showCollapsed`: `true`**      
+→ Las sugerencias quedan colapsadas por defecto (no intrusivas).
