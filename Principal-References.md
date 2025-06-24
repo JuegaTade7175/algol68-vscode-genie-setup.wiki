@@ -147,12 +147,3 @@
 
 * **`security.workspace.trust.untrustedFiles`: `"open"`**          
   • Allows opening files from untrusted workspaces without extra prompts.
-
-* **`editor.inlineSuggest.edits.allowCodeShifting`: `"never"`**      
-  • Prevents inline suggestion from moving your already written code.
-
-* **`editor.inlineSuggest.edits.renderSideBySide`: `"never"`**    
-  • It doesn't show the "side" suggestion, only inline.
-
-* **`editor.inlineSuggest.edits.showCollapsed`: `true`**      
-  • Suggestions are collapsed by default (non-intrusive).
