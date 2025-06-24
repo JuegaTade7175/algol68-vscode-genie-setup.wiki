@@ -120,7 +120,7 @@
 
 ---
 
-### 🦺 \[algol68]-Specific Settings
+### 🦺 Specific Settings
 
 ```json
 "[algol68]": {
