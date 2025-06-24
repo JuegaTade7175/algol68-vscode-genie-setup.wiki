@@ -147,3 +147,6 @@
 
 * **`security.workspace.trust.untrustedFiles`: `"open"`**          
   • Allows opening files from untrusted workspaces without extra prompts.
+
+* **`editor.minimap.enabled`: `false`**          
+  • Disables the minimap on the right side of the editor (for more space).
