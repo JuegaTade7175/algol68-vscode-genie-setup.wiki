@@ -130,6 +130,7 @@
   "files.encoding": "utf8",
   "editor.tabSize": 4,
   "editor.insertSpaces": true,
+  "editor.suggest.insertMode": "replace",
   "editor.detectIndentation": false
 }
 ```
