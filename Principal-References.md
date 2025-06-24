@@ -87,7 +87,7 @@
 
 ### 📀 File Associations
 
-* **`files.associations`**
+* **`files.associations`: `{}`** 
 
   ```json
   "*.a68": "algol68",
