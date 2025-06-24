@@ -118,7 +118,7 @@
 * **`editor.fontLigatures`: `true`**        
   • Enables all font ligatures (e.g. `<=`, `=>`, `===`).
 
-* **`editor.quickSuggestions:{other, comments, strings}`: `true`**      
+* **`editor.quickSuggestions:other.comments.strings`: `true`**      
   • Enables suggestions while typing inside the compiler.
 
 ---
