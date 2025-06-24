@@ -83,9 +83,6 @@
 * **`code-runner.saveFileBeforeRun`: `true`**          
   • Auto-saves the file before running it.
 
-* **`code-runner.clearPreviousOutput`: `true`**         
-  • Clears old output before each run for a clean view.
-
 ---
 
 ### 📀 File Associations
