@@ -115,11 +115,11 @@
 * **`editor.formatOnSave`: `true`**          
   • Automatically formats code on save (doesn’t affect compiler files).
 
-* **`editor.quickSuggestions.strings`: `true`**      
-  • Enables suggestions while typing inside string literals.
-
 * **`editor.fontLigatures`: `true`**        
   • Enables all font ligatures (e.g. `<=`, `=>`, `===`).
+
+* **`editor.quickSuggestions:{other, comments, strings}`: `true`**      
+  • Enables suggestions while typing inside the compiler.
 
 ---
 
