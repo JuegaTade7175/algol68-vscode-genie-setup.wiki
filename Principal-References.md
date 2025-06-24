@@ -64,6 +64,9 @@
 * **`terminal.integrated.unicodeVersion`: `"11"`**           
   • Ensures support for the latest Unicode emoji and glyphs.
 
+* **`terminal.integrated.gpuAcceleration`: `"on"`**       
+  • Forces the integrated terminal to use GPU acceleration for rendering.
+
 * **`terminal.integrated.defaultProfile.windows`: `"PowerShell"`**           
   • Sets PowerShell as the default for new terminals (overrideable per-project).
 
