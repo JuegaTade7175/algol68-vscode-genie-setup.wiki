@@ -149,7 +149,7 @@
   • Allows opening files from untrusted workspaces without extra prompts.
 
 * **`editor.inlineSuggest.edits.allowCodeShifting`: `"never"`**      
-  • Prevents inline suggestion from moving your already written code (safe).
+  • Prevents inline suggestion from moving your already written code.
 
 * **`editor.inlineSuggest.edits.renderSideBySide`: `"never"`**    
   • It doesn't show the "side" suggestion, only inline.
