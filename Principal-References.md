@@ -137,19 +137,3 @@
 • Allows to inserts spaces.
 • Replaces coding lines correctly.                      
 • Disables auto-indent sniffing.
-
----
-
-### 🔍 Explorer & Accessibility
-
-* **`security.workspace.trust.untrustedFiles`: `"open"`**          
-  • Allows opening files from untrusted workspaces without extra prompts.
-
-* **`editor.accessibilitySupport`: `"on"`**           
-  • Forces accessibility mode (for screen readers, high-contrast).
-
-* **`explorer.confirmDelete`: `false`**           
-  • Disables the “Are you sure?” popup when deleting files in the Explorer.
-
-* **`editor.minimap.enabled`: `false`**          
-  • Disables the minimap on the right side of the editor (for more space).
