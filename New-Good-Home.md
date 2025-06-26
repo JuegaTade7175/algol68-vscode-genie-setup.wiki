@@ -16,7 +16,7 @@ This Wiki is the home for all detailed documentation, roadmaps, and community-co
    In-depth explanation of `settings.json` and the role of each function.
 
 4. [Other References](Other-References)  
-   In-depth explanation of `.bashrc`, `.minttyrc`, `.bat`, and their role.
+   In-depth explanation of `.bashrc`, `.minttyrc`, `a68g-utf8.bat`, `gnuplotrc`.
 
 5. [Community & Support](Community-&-Support)  
    Links to Discussions, Issue templates, Sponsorship info, and how to contribute.
