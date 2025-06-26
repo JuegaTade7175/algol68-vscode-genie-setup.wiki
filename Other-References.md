@@ -1,18 +1,10 @@
 ### 🍪 `.bashrc`
 
 ```bash
-export LANG=en_US.UTF-8
-export LC_ALL=en_US.UTF-8
 export WINPTY_UTF8=1
 alias a68g='/LETTER/Users/your_username/LOCATION/algol68g-3.5.15.win32/algol68g-3.5.15/bin/a68g-utf8.bat'
 tput reset 2>/dev/null || echo -n
 ````
-
-* **`export LANG=en_US.UTF-8`**                  
-  • Sets system language to UTF-8 `65001` encoding for language and locale.    
-
-* **`export LC_ALL=en_US.UTF-8`**         
-  • Forces the Git Bash terminal to ensure correct display of special characters.
 
 * **`export WINPTY_UTF8=1`**                
   • Tells Windows 11 terminal emulator `winpty` to use UTF-8 `65001` mode.         
@@ -29,15 +21,11 @@ tput reset 2>/dev/null || echo -n
 
 ```ini
 Charset=UTF-8
-Locale=en_US
 FontHeight=14
 ```
 
 * **`Charset=UTF-8`**           
   • Forces Mintty to use UTF-8 `65001` charset.
-
-* **`Locale=en_US`**          
-  • Sets terminal locale to US formatting.    
 
 * **`FontHeight=14`**          
   • Sets font size for better readability.
