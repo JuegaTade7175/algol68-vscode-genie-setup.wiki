@@ -48,3 +48,22 @@ chcp 65001 > nul
 
 * **`"…\a68g.exe" %*`**        
   • Executes ALGOL 68 compiler with any parameters you could pass (`%*`).            
+
+---
+
+### 📊 `gnuplotrc`
+
+```gnuplot
+set encoding utf8
+set locale ""
+set terminal pngcairo enhanced
+```
+
+* **`set encoding utf8`**           
+  • Ensures that gnuplot uses use UTF-8 `65001`.
+
+* **`set locale ""`**           
+  • Uses the system locale and avoids errors.
+
+* **`set terminal pngcairo enhanced`**           
+  • Uses the pngcairo export with rich font support.
