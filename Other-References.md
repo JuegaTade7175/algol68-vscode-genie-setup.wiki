@@ -63,7 +63,7 @@ set terminal pngcairo enhanced
   • Ensures that gnuplot uses UTF-8 `65001` charset.
 
 * **`set locale ""`**           
-  • Uses the system locale to prevent and avoids errors.
+  • Uses the system locale to prevent errors on regions.
 
 * **`set terminal pngcairo enhanced`**           
   • Uses the pngcairo export with rich font support.
